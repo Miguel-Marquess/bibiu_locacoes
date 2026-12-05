@@ -326,7 +326,7 @@ nav ul li a[aria-current="page"] {
 }
 
 
-#produtos article h4 {
+#produtos article div h4 {
     font-size: 1.5rem;
     color: var(--color-primary);
 }
