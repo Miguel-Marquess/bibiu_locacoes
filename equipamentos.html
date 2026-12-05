@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Bibiu Locações</title>
+</head>
+<body>
+    <header>
+        <div id="menu">
+            <div id="titulo">
+                <h2>BIBIU</h2>
+                <h5>LOCAÇÕES</h5>
+            </div>
+            <button type="button" id="btn-menu" aria-label="Abrir menu hamburguer">☰</button>        
+            <nav class="fechado" id="hamburguer">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="empresa.html">Empresa</a></li>
+                    <li><a href="equipamentos.html" aria-current="page">Equipamentos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+            <a href="equipamentos.html" class='botao'id="botao-orcamento" aria-label="Botao de Solicitar botao-orcamento">Solicitar Orçamento</a>
+        </div>
+    </header>
+    <main id="equipamentos-page">
+        <section class="entrada" id="entrada-equipamentos">
+            <div>
+                <h4>CATÁLOGO DE LOCAÇÃO</h4>
+                <h1>O equipamento certo para cada etapa.</h1>
+                <p>Encontre soluções para estrutura, preparo, perfuração e demolição. Consulte nossa equipe sobre modelos e disponibilidade.</p>
+            </div>
+        </section>
+        <aside id="busca-equipamentos">
+            <h3>Encontre seu equipamento</h3>
+            <input type="search" placeholder="Buscar equipamento...">
+            <button type="button" id="todos-equipamentos">Todos os equipamentos</button>
+            <button type="button" class="itens" id="item-andaimes">Andaimes</button>
+            <button type="button" class="itens" id="item-escoras">Escoras</button>
+            <button type="button" class="itens" id="item-betoneiras">Betoneiras</button>
+            <button type="button" class="itens" id="item-marteletes">Marteletes</button>
+            <div id="ajuda">
+                <h4>Precisa de ajuda?</h4>
+                <p>Descreva sua obra e nós ajudamos você</p>
+                <a href="contato.html" aria-label="Link para contato" class="link">Faça contato com a gente →</a>
+            </div>
+        </aside>
+        
+        <section class="produtos" id="produtos-equipamentos">
+            <p>4 categorias de equipamentos</p>
+            <article>
+                <img src="media/Andaimes.svg" alt="">
+                <div>
+                    <h4>Andaimes</h4>
+                    <p>Trabalhe em altura</p>
+                    <a href="andaime.html" class="link">Ver equipamento →</a>
+                </div>
+            </article>
+            <article>
+                <img src="media/Escoras.svg" alt="">
+                <div>
+                    <h4>Escoras</h4>
+                    <p>Apoio para lajes</p>
+                    <a href="escoras.html" class="link">Ver equipamento →</a>
+                </div>
+            </article>
+            <article>
+                <img src="media/Betoneiras.svg" alt="">
+                <div>
+                    <h4>Betoneiras</h4>
+                    <p>Faça cimento</p>
+                    <a href="betoneiras.html" class="link">Ver equipamento →</a>
+                </div>
+            </article>
+            <article>
+                <img src="media/Marteletes.svg" alt="">
+                <div>
+                    <h4>Marteletes</h4>
+                    <p>Potência para perfurar</p>
+                    <a href="marteletes.html" class="link">Ver equipamento →</a>
+                </div>
+            </article>
+            <p>Modelos e condições de locação sujeitos à disponibilidade. Consulte a equipe.</p>
+        </section>
+    </main>
+    <footer>
+        <div id="titulo">
+            <h2>BIBIU</h2>
+            <h5>LOCAÇÕES</h5>
+            <p>Equipamentos para construir</p>
+        </div>
+        <div id="navegue">
+            <h5>Navegue</h5>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="empresa.html">A empresa</a></li>
+                <li><a href="equipamento.html">Equipamentos</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </div>
+        <div>
+            <h5>Conte com BIBIU</h5>
+            <p>Segunda a sexta, das 7 as 17hr</p>
+        </div>
+    </footer>
+</body>
+    <script>
+        const botao_hamburguer = document.querySelector('#btn-menu')
+        const menu_hamburguer = document.querySelector('#hamburguer')
+
+        botao_hamburguer.addEventListener('click', () => {
+            botao_hamburguer.textContent = botao_hamburguer.textContent === '☰' ? 'X' : '☰';
+            menu_hamburguer.classList.toggle('fechado');
+            menu_hamburguer.classList.toggle('aberto');
+            document.body.classList.toggle('menu-aberto');
+        })
+    </script>
+</html>
