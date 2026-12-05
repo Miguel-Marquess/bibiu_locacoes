@@ -314,19 +314,30 @@ nav ul li a[aria-current="page"] {
 }
 
 
-#produtos article div {
+#produtos div {
     display: flex;
     flex-direction: column;
     gap: 0.7rem;
     padding: 1rem;
 }
 
+#catalogo {
+    grid-column: 1/-1;
+}
+
+
 #produtos article h4 {
     font-size: 1.5rem;
     color: var(--color-primary);
 }
-#produtos article p {
+
+#produtos div p {
     color: var(--muted);
+}
+
+#produtos div h2 {
+    font-size: 1.4rem;
+    color: var(--color-primary);
 }
 
 @keyframes link-pulsar {
@@ -345,6 +356,12 @@ nav ul li a[aria-current="page"] {
 #produtos article a:hover {
     filter: brightness(1.5);
 }
+
+#produtos div h4 {
+    font-size: 0.8rem;
+    color: var(--color-primary);
+}
+
 
 @media (min-width: 640px) {
     #produtos {
