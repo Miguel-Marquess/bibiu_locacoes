@@ -57,6 +57,10 @@ body.menu-aberto main{
     filter: brightness(0.5);
 }
 
+main {
+    background-color: var(--color-background);
+}
+
 a.botao:hover {
     filter: brightness(1.1);
     cursor: pointer;
