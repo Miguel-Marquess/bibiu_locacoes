@@ -391,6 +391,12 @@ a.link:hover {
     }
 }
 
+@media (min-width: 1564px) {
+    .produtos {
+        grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    }
+}
+
 footer h5 {
     font-size: 1.3rem;
     display: flex;
