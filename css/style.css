@@ -90,6 +90,9 @@ header {
 #titulo h2 {
     color: var(--color-surface);
 }
+body.escuro #titulo h2 {
+    color: var(--color-text);
+}
 
 #btn-menu {
     background: none;
@@ -134,7 +137,7 @@ nav.aberto ul {
 
 nav ul li a {
     text-decoration: none;
-    color: var(--color-surface);
+    color: var(--muted);
     transition: 0.7s;
 }
 
@@ -146,6 +149,20 @@ nav ul li a[aria-current="page"] {
     color: var(--color-accent);
     padding: 0.5rem;
     border-bottom: 1px solid var(--color-accent);
+}
+
+#modo-escuro {
+    display: inline-block;
+    border: none;
+    background: none;
+    color: var(--muted);
+    font-size: 1rem;
+    transition: 0.7s;
+    cursor: pointer;
+}
+
+#modo-escuro:hover {
+    filter: brightness(1.5);
 }
 
 #botao-orcamento {
@@ -255,6 +272,11 @@ nav ul li a[aria-current="page"] {
     text-align: center;
 }
 
+body.escuro #botao-contato {
+    color: var(--color-text);
+    border: 1px solid var(--muted);
+}
+
 #botao-contato:hover {
     transform: var(--botao-transform-hover);
 }
@@ -301,6 +323,14 @@ nav ul li a[aria-current="page"] {
 
 #outdor article p {
     font-size: 0.8rem;
+}
+
+body.escuro #outdor h4 {
+    color: var(--color-text);
+}
+
+body.escuro #outdor p {
+    color: var(--color-text);
 }
 
 @media (min-width: 600px) {
@@ -405,6 +435,10 @@ footer h5 {
     margin-bottom: 0.5em;
 }
 
+body.escuro footer h5 {
+    color: var(--color-text);
+}
+
 footer {
     display: grid;
     grid-template-columns: 1fr;
@@ -420,7 +454,7 @@ footer div#navegue ul {
     list-style: none;
 }
 footer div#navegue ul li a, p{
-    color: var(--color-surface);
+    color: var(--muted);
     opacity: 80%;
     transition: 0.7s;
 }
