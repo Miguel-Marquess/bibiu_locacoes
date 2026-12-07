@@ -535,3 +535,81 @@ p {
         grid-area: produtos;
     }
 }
+
+#duvidas-contato h2 {
+    color: var(--color-primary);
+    font-size: 2rem;
+}
+
+#duvidas-contato h4 {
+    font-size: 1rem;
+    font-weight: 400;
+    flex-direction: column;
+}
+
+#duvidas-contato {
+    flex-direction: column;
+}
+#duvidas-contato div{
+    align-self: flex-start;
+    width: 100%;
+    max-width: none;
+}
+.duvidas {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--color-background);
+    padding: 1rem;
+    gap: 1rem;
+    width: 100%;
+    border-radius: var(--radius);
+}
+
+.duvidas div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: none;
+    cursor: pointer;
+}
+
+.paragrafo {
+    display: none;
+    animation: texto-pular 1s ease-in-out;
+}
+
+.paragrafo.aberto {
+    display: block;
+}
+
+.duvidas-span {
+    color: var(--color-primary);
+    font-size: 2rem;
+}
+
+.duvidas-span.aberto {
+    font-size: 1rem;
+}
+
+@keyframes texto-pular {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 100%;
+    }
+
+    0%, 100% {
+        transform: scale(1)
+    }
+
+    50% {
+        transform: scale(1.1)
+    }
+}
+
+
+
