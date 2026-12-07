@@ -23,6 +23,7 @@
                     <li><a href="empresa.html">Empresa</a></li>
                     <li><a href="equipamentos.html" aria-current="page">Equipamentos</a></li>
                     <li><a href="contato.html">Contato</a></li>
+                    <li><button id="modo-escuro" type="button">Modo escuro</button></li>
                 </ul>
             </nav>
             <a href="equipamentos.html" class='botao'id="botao-orcamento" aria-label="Botao de Solicitar botao-orcamento">Solicitar Orçamento</a>
@@ -118,6 +119,23 @@
             menu_hamburguer.classList.toggle('fechado');
             menu_hamburguer.classList.toggle('aberto');
             document.body.classList.toggle('menu-aberto');
+        })
+
+        const tema_atual = localStorage.getItem('tema');
+
+        if (tema_atual === 'escuro') {
+            document.body.classList.add('escuro');
+             document.querySelector('#modo-escuro').textContent = 'Modo claro';
+        }
+
+        const botao_escuro = document.querySelector('#modo-escuro');
+        botao_escuro.addEventListener('click', () => {
+            document.body.classList.toggle('escuro');
+            const tema = document.body.classList.contains('escuro') ? 'escuro' : 'claro';
+
+            localStorage.setItem('tema', tema);
+
+            botao_escuro.textContent = botao_escuro.textContent === "Modo escuro" ? "Modo claro" : "Modo escuro";
         })
     </script>
 </html>

@@ -23,6 +23,7 @@
                     <li><a href="empresa.html">Empresa</a></li>
                     <li><a href="equipamentos.html">Equipamentos</a></li>
                     <li><a href="contato.html"  aria-current="page">Contato</a></li>
+                    <li><button id="modo-escuro" type="button">Modo escuro</button></li>
                 </ul>
             </nav>
             <a href="equipamentos.html" class='botao'id="botao-orcamento" aria-label="Botao de Solicitar botao-orcamento">Solicitar Orçamento</a>
@@ -103,11 +104,27 @@
             element.addEventListener('click', () => {
                 const span = element.querySelector('.duvidas-span')
                 span.textContent = span.textContent === " - " ? "x" : " - ";
-                span.classList.toggle('aberto')
-                const paragrafo = element.querySelector('.paragrafo')
-                paragrafo.classList.toggle('aberto')
+                span.classList.toggle('aberto');
+                const paragrafo = element.querySelector('.paragrafo');
+                paragrafo.classList.toggle('aberto');
             })
         });
 
+        const tema_atual = localStorage.getItem('tema');
+
+        if (tema_atual === 'escuro') {
+            document.body.classList.add('escuro');
+            document.querySelector('#modo-escuro').textContent = 'Modo claro';
+        }
+
+        const botao_escuro = document.querySelector('#modo-escuro');
+        botao_escuro.addEventListener('click', () => {
+            document.body.classList.toggle('escuro');
+            const tema = document.body.classList.contains('escuro') ? 'escuro' : 'claro';
+
+            localStorage.setItem('tema', tema);
+
+            botao_escuro.textContent = botao_escuro.textContent === "Modo escuro" ? "Modo claro" : "Modo escuro";
+        })
     </script>
 </html>
