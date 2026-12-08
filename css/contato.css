@@ -1,0 +1,180 @@
+/* ===== Página: Contato ===== */
+#entrada-contato, #contato, #faq {
+    --b-azul: #134b8a;
+    --b-amarelo: #f6c10e;
+    --b-superficie: #eaf1f9;
+    --b-borda: #d5e0ee;
+}
+
+.migalhas {
+    display: flex; flex-wrap: wrap; gap: 6px; list-style: none;
+    padding: 0; margin: 0 0 16px; font-size: .8rem;
+}
+.migalhas li + li::before { content: "/"; margin-right: 6px; opacity: .6; }
+.migalhas a { text-decoration: none; color: inherit; opacity: .8; }
+
+#entrada-contato { background: var(--b-superficie); padding: 40px 20px; }
+#entrada-contato h4 { font-size: .72rem; letter-spacing: .08em; color: var(--b-azul); margin-bottom: 8px; }
+#entrada-contato h1 { color: var(--b-azul); font-size: clamp(1.6rem, 5vw, 2.3rem); margin-bottom: 10px; }
+
+/* grade principal: formulário + laterais */
+#contato {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas: "form" "whats" "horarios" "entrega";
+    gap: 20px;
+    padding: 40px 20px;
+}
+.form-box { grid-area: form; }
+.lateral-azul { grid-area: whats; }
+.horarios { grid-area: horarios; }
+.entrega { grid-area: entrega; }
+
+.form-box h2 { color: var(--b-azul); font-size: 1.4rem; margin-bottom: 6px; }
+.form-box > p { font-size: .88rem; margin-bottom: 20px; }
+
+/* grade do formulário */
+#form-orcamento {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "nome"
+        "whatsapp"
+        "email"
+        "equipamento"
+        "cidade"
+        "periodo"
+        "quantidade"
+        "mensagem"
+        "aceite"
+        "enviar"
+        "aviso"
+        "status";
+    gap: 14px;
+}
+.campo-nome { grid-area: nome; }
+.campo-whatsapp { grid-area: whatsapp; }
+.campo-email { grid-area: email; }
+.campo-equipamento { grid-area: equipamento; }
+.campo-cidade { grid-area: cidade; }
+.campo-periodo { grid-area: periodo; }
+.campo-quantidade { grid-area: quantidade; }
+.campo-mensagem { grid-area: mensagem; }
+.campo-aceite { grid-area: aceite; }
+.enviar { grid-area: enviar; }
+.campo-aviso { grid-area: aviso; }
+.status-form { grid-area: status; }
+
+.campo { display: flex; flex-direction: column; gap: 6px; }
+.campo label { font-size: .82rem; font-weight: 600; color: var(--b-azul); }
+.campo label span { color: #c0392b; }
+.campo input, .campo select, .campo textarea {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid var(--b-borda);
+    border-radius: 4px;
+    font: inherit;
+    font-size: .9rem;
+    background: #fff;
+    color: #1b2a41;
+}
+.campo textarea { min-height: 110px; resize: vertical; }
+.campo input:focus, .campo select:focus, .campo textarea:focus {
+    outline: 2px solid var(--b-azul);
+    outline-offset: 1px;
+}
+
+.campo-aceite { display: flex; gap: 8px; align-items: flex-start; font-size: .8rem; }
+.campo-aceite input { margin-top: 3px; }
+
+.enviar {
+    justify-self: start;
+    background: var(--b-amarelo);
+    color: var(--b-azul);
+    border: 0;
+    border-radius: 4px;
+    padding: 12px 22px;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    cursor: pointer;
+}
+.enviar:hover { filter: brightness(.95); }
+.campo-aviso { font-size: .75rem; opacity: .7; }
+.status-form {
+    background: #e6f6ea; color: #1e6b36;
+    padding: 10px 12px; border-radius: 4px; font-size: .88rem;
+}
+
+/* laterais */
+.lateral-azul {
+    background: var(--b-azul); color: #fff;
+    border-radius: 6px; padding: 22px;
+}
+.lateral-azul h3 { margin-bottom: 8px; }
+.lateral-azul p { font-size: .9rem; margin-bottom: 14px; }
+.lateral-azul .botao { display: inline-block; }
+.lateral {
+    background: var(--b-superficie);
+    border: 1px solid var(--b-borda);
+    border-radius: 6px; padding: 20px;
+}
+.lateral h3 { color: var(--b-azul); font-size: 1rem; margin-bottom: 6px; }
+.lateral p { font-size: .88rem; line-height: 1.5; margin-bottom: 6px; }
+
+/* FAQ */
+#faq { background: var(--b-superficie); padding: 40px 20px; }
+#faq h4 { font-size: .72rem; letter-spacing: .08em; color: var(--b-azul); margin-bottom: 8px; }
+#faq h2 { color: var(--b-azul); font-size: clamp(1.4rem, 4vw, 2rem); margin-bottom: 8px; }
+.faq { display: grid; gap: 10px; margin-top: 20px; }
+.faq details {
+    background: #fff;
+    border: 1px solid var(--b-borda);
+    border-radius: 4px;
+    padding: 14px 16px;
+}
+.faq summary {
+    cursor: pointer; font-weight: 600; color: var(--b-azul); font-size: .92rem;
+    list-style: none; display: flex; justify-content: space-between; gap: 12px;
+}
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-size: 1.2rem; line-height: 1; }
+.faq details[open] summary::after { content: "–"; }
+.faq details p { margin-top: 10px; font-size: .88rem; line-height: 1.5; }
+
+/* modo escuro */
+body.escuro #entrada-contato, body.escuro #contato, body.escuro #faq {
+    --b-azul: #8fb8ee; --b-superficie: #1a2638; --b-borda: #2d3b52;
+}
+body.escuro .lateral-azul { background: #0f2745; }
+body.escuro .faq details { background: #141d2c; }
+
+/* tablet */
+@media (min-width: 768px) {
+    #entrada-contato, #contato, #faq { padding-left: 8vw; padding-right: 8vw; }
+    #form-orcamento {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "nome nome"
+            "whatsapp email"
+            "equipamento cidade"
+            "periodo quantidade"
+            "mensagem mensagem"
+            "aceite aceite"
+            "enviar enviar"
+            "aviso aviso"
+            "status status";
+    }
+}
+
+/* desktop */
+@media (min-width: 1024px) {
+    #contato {
+        grid-template-columns: 2fr 1fr;
+        grid-template-areas:
+            "form whats"
+            "form horarios"
+            "form entrega";
+        grid-template-rows: auto auto 1fr;
+        align-items: start;
+    }
+}

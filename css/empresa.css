@@ -1,0 +1,133 @@
+/* ===== Página: A empresa ===== */
+#empresa-page {
+    --b-azul: #134b8a;
+    --b-amarelo: #f6c10e;
+    --b-superficie: #eaf1f9;
+    --b-texto: #1b2a41;
+    --b-borda: #d5e0ee;
+}
+
+/* migalhas (usadas também em andaime e contato) */
+.migalhas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 16px;
+    font-size: 0.8rem;
+}
+.migalhas li + li::before { content: "/"; margin-right: 6px; opacity: .6; }
+.migalhas a { text-decoration: none; color: inherit; opacity: .8; }
+
+#empresa-page .entrada {
+    background: var(--b-superficie);
+    padding: 40px 20px;
+}
+#empresa-page .entrada h4,
+#empresa-page .secao h4 {
+    font-size: 0.72rem;
+    letter-spacing: .08em;
+    color: var(--b-azul);
+    margin-bottom: 8px;
+}
+#empresa-page .entrada h1 {
+    color: var(--b-azul);
+    font-size: clamp(1.7rem, 5vw, 2.6rem);
+    line-height: 1.15;
+    margin-bottom: 12px;
+}
+
+#empresa-page .secao { padding: 40px 20px; }
+#empresa-page .secao h2 {
+    color: var(--b-azul);
+    font-size: clamp(1.4rem, 4vw, 2rem);
+    margin-bottom: 12px;
+}
+#empresa-page .secao.surface { background: var(--b-superficie); }
+
+/* quem somos: imagem + texto */
+#quem-somos {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    align-items: center;
+}
+#quem-somos img {
+    width: 100%;
+    height: 100%;
+    max-height: 340px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+#quem-somos p { margin-bottom: 12px; line-height: 1.6; }
+#quem-somos .botao { display: inline-block; margin-top: 8px; }
+
+/* cartões de compromisso */
+#compromisso .cartoes {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 24px;
+}
+#compromisso article {
+    background: #fff;
+    border: 1px solid var(--b-borda);
+    border-radius: 6px;
+    padding: 20px;
+}
+#compromisso article img { width: 28px; height: 28px; margin-bottom: 12px; }
+#compromisso article h4 { font-size: 1rem; color: var(--b-azul); letter-spacing: 0; margin-bottom: 6px; }
+#compromisso article p { font-size: .9rem; line-height: 1.5; }
+
+/* passos */
+.passos {
+    list-style: none;
+    padding: 0;
+    margin: 24px 0 0;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+.passos .numero {
+    display: inline-block;
+    background: var(--b-amarelo);
+    color: var(--b-azul);
+    font-family: "Montserrat", sans-serif;
+    font-weight: 800;
+    padding: 4px 10px;
+    margin-bottom: 10px;
+    border-radius: 3px;
+}
+.passos h4 { font-size: 1rem; letter-spacing: 0; color: var(--b-azul); margin-bottom: 4px; }
+.passos p { font-size: .9rem; line-height: 1.5; }
+
+/* faixa de chamada (empresa e andaime) */
+.chamada {
+    background: var(--b-azul, #134b8a);
+    color: #fff;
+    padding: 32px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+}
+.chamada h2 { font-size: clamp(1.3rem, 4vw, 1.8rem); margin-bottom: 6px; }
+.chamada .botao { display: inline-block; }
+
+/* modo escuro */
+body.escuro #empresa-page { --b-azul: #8fb8ee; --b-superficie: #1a2638; --b-texto: #e6edf7; --b-borda: #2d3b52; }
+body.escuro #compromisso article { background: #141d2c; }
+body.escuro .chamada { background: #0f2745; }
+
+/* tablet e desktop */
+@media (min-width: 768px) {
+    #empresa-page .entrada,
+    #empresa-page .secao,
+    .chamada { padding-left: 8vw; padding-right: 8vw; }
+    #empresa-page .entrada { padding-top: 56px; padding-bottom: 56px; }
+    #quem-somos { grid-template-columns: 1.1fr 1fr; gap: 48px; }
+    #compromisso .cartoes,
+    .passos { grid-template-columns: repeat(3, 1fr); }
+    .chamada { flex-direction: row; align-items: center; justify-content: space-between; }
+}

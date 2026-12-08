@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/empresa.css">
+
+    <title>A empresa | Bibiu Locações</title>
+</head>
+<body>
+    <header>
+        <div id="menu">
+            <div id="titulo">
+                <h2>BIBIU</h2>
+                <h5>LOCAÇÕES</h5>
+            </div>
+            <button type="button" id="btn-menu" aria-label="Abrir menu hamburguer">☰</button>
+            <nav class="fechado" id="hamburguer">
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="empresa.html" aria-current="page">Empresa</a></li>
+                    <li><a href="equipamentos.html">Equipamentos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><button id="modo-escuro" type="button">Modo escuro</button></li>
+                </ul>
+            </nav>
+            <a href="contato.html" class='botao' id="botao-orcamento" aria-label="Botao de Solicitar orçamento">Solicitar Orçamento</a>
+        </div>
+    </header>
+    <main id="empresa-page">
+        <section class="entrada" id="entrada-empresa">
+            <div>
+                <ol class="migalhas" aria-label="Você está em"><li><a href="index.html">Início</a></li><li aria-current="page">A empresa</li></ol>
+                <h4>CONHEÇA A BIBIU</h4>
+                <h1>Mais do que alugar.<br>Fazer parte da sua construção.</h1>
+                <p>Equipamentos, orientação e uma parceria próxima para o dia a dia de obra.</p>
+            </div>
+        </section>
+
+        <section class="secao" id="quem-somos">
+            <img src="media/Equipe.jpg" alt="Trabalhadores em um galpão de equipamentos para construção">
+            <div>
+                <h4>QUEM SOMOS</h4>
+                <h2>Uma parceria firme,<br>em cada etapa.</h2>
+                <p>A BIBIU LOCAÇÕES atende quem precisa construir, reformar e transformar. Reunimos equipamentos essenciais para a construção civil e um atendimento que acompanha sua necessidade.</p>
+                <p>De uma pequena reforma a uma nova estrutura, ajudamos você a escolher o equipamento adequado e a organizar a locação com clareza e simplicidade.</p>
+                <a href="contato.html" class="botao btn-acento">Fale com nossa equipe →</a>
+            </div>
+        </section>
+
+        <section class="secao surface" id="compromisso">
+            <h4>NOSSO JEITO DE TRABALHAR</h4>
+            <h2>Compromisso que acompanha sua obra.</h2>
+            <p>Uma experiência objetiva, com atenção aos detalhes que fazem diferença.</p>
+            <div class="cartoes">
+                <article>
+                    <img src="media/shield.svg" alt="">
+                    <h4>Cuidado com os equipamentos</h4>
+                    <p>Revisão e conferência para disponibilizar equipamentos em boas condições de uso.</p>
+                </article>
+                <article>
+                    <img src="media/chat.svg" alt="">
+                    <h4>Proximidade no atendimento</h4>
+                    <p>Com atenção às necessidades e orientação sobre a locação do início ao fim.</p>
+                </article>
+                <article>
+                    <img src="media/tool.svg" alt="">
+                    <h4>Praticidade no dia a dia</h4>
+                    <p>Condições objetivas e organização para ajudar no planejamento da sua obra.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="secao" id="como-funciona">
+            <h4>SIMPLES, DO INÍCIO AO FIM</h4>
+            <h2>Como funciona a locação</h2>
+            <p>Em poucos passos, sua obra fica pronta para avançar.</p>
+            <ol class="passos">
+                <li>
+                    <span class="numero">01</span>
+                    <h4>Conte sobre sua obra</h4>
+                    <p>Informe o equipamento, a quantidade e o período de uso.</p>
+                </li>
+                <li>
+                    <span class="numero">02</span>
+                    <h4>Receba uma proposta</h4>
+                    <p>Nossa equipe retorna o contato e prepara seu orçamento.</p>
+                </li>
+                <li>
+                    <span class="numero">03</span>
+                    <h4>Combine a locação</h4>
+                    <p>Alinhe as condições, a retirada ou a entrega com a equipe.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section class="chamada" id="chamada-empresa">
+            <div>
+                <h2>Sua próxima obra começa aqui.</h2>
+                <p>Conte o que você precisa. A BIBIU ajuda a encontrar a solução.</p>
+            </div>
+            <a href="contato.html" class="botao btn-acento">Solicitar orçamento →</a>
+        </section>
+    </main>
+    <footer>
+        <div id="titulo">
+            <h2>BIBIU</h2>
+            <h5>LOCAÇÕES</h5>
+            <p>Equipamentos para construir</p>
+        </div>
+        <div id="navegue">
+            <h5>Navegue</h5>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="empresa.html">A empresa</a></li>
+                <li><a href="equipamentos.html">Equipamentos</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </div>
+        <div>
+            <h5>Conte com BIBIU</h5>
+            <p>Segunda a sexta, das 7 as 17hr</p>
+        </div>
+    </footer>
+</body>
+    <script>
+        const botao_hamburguer = document.querySelector('#btn-menu')
+        const menu_hamburguer = document.querySelector('#hamburguer')
+
+        botao_hamburguer.addEventListener('click', () => {
+            botao_hamburguer.textContent = botao_hamburguer.textContent === '☰' ? 'X' : '☰';
+            menu_hamburguer.classList.toggle('fechado');
+            menu_hamburguer.classList.toggle('aberto');
+            document.body.classList.toggle('menu-aberto');
+        })
+
+        const tema_atual = localStorage.getItem('tema');
+
+        if (tema_atual === 'escuro') {
+            document.body.classList.add('escuro');
+            document.querySelector('#modo-escuro').textContent = 'Modo claro';
+        }
+
+        const botao_escuro = document.querySelector('#modo-escuro');
+        botao_escuro.addEventListener('click', () => {
+            document.body.classList.toggle('escuro');
+            const tema = document.body.classList.contains('escuro') ? 'escuro' : 'claro';
+
+            localStorage.setItem('tema', tema);
+
+            botao_escuro.textContent = botao_escuro.textContent === "Modo escuro" ? "Modo claro" : "Modo escuro";
+        })
+    </script>
+</html>
