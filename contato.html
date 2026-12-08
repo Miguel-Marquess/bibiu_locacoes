@@ -6,14 +6,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="css/style.css">
-<<<<<<< HEAD
-
-    <title>Bibiu Locações</title>
-=======
     <link rel="stylesheet" href="css/contato.css">
 
     <title>Contato | Bibiu Locações</title>
->>>>>>> a1b48be (Tudo Pronto para envio)
 </head>
 <body>
     <header>
@@ -22,62 +17,12 @@
                 <h2>BIBIU</h2>
                 <h5>LOCAÇÕES</h5>
             </div>
-<<<<<<< HEAD
-            <button type="button" id="btn-menu" aria-label="Abrir menu hamburguer">☰</button>        
-=======
             <button type="button" id="btn-menu" aria-label="Abrir menu hamburguer">☰</button>
->>>>>>> a1b48be (Tudo Pronto para envio)
             <nav class="fechado" id="hamburguer">
                 <ul>
                     <li><a href="index.html">Inicio</a></li>
                     <li><a href="empresa.html">Empresa</a></li>
                     <li><a href="equipamentos.html">Equipamentos</a></li>
-<<<<<<< HEAD
-                    <li><a href="contato.html"  aria-current="page">Contato</a></li>
-                    <li><button id="modo-escuro" type="button">Modo escuro</button></li>
-                </ul>
-            </nav>
-            <a href="equipamentos.html" class='botao'id="botao-orcamento" aria-label="Botao de Solicitar botao-orcamento">Solicitar Orçamento</a>
-        </div>
-    </header>
-    <main>
-        <section class="entrada esquerda" id="duvidas-contato">
-            <div>
-                <h4>DUVIDAS FREQUENTES</h4>
-                <h2>Antes de alugar, saiba mais.</h2>
-                <p>Informação clara para você planejar sua obra.</p>
-            </div>
-            <article class="duvidas">
-                <div>
-                    <h4>Como solicito um orçamento? </h4>
-                    <span class="duvidas-span"> - </span>
-                </div>
-                <p class="paragrafo">Preencha o formulário ou fale com a equipe. Informe o equipamento, a quantidade, a cidade e o período desejado.</p>
-            </article>
-            <article class="duvidas">
-                <div>
-                    <h4>Posso alugar por poucos dias? </h4>
-                    <span class="duvidas-span"> - </span>
-                </div>
-                <p class="paragrafo">Consulte a equipe sobre os períodos disponíveis e as condições para cada equipamento.</p>
-            </article>
-            <article class="duvidas">
-                <div>
-                    <h4>A BIBIU realiza a entrega dos equipamentos? </h4>
-                    <span class="duvidas-span"> - </span>
-                </div>
-                <p class="paragrafo">A disponibilidade de entrega e retirada deve ser confirmada com a equipe, conforme o local da obra.</p>
-            </article>
-            <article class="duvidas">
-                <div>
-                    <h4>Como sei qual equipamento escolher? </h4>
-                    <span class="duvidas-span"> - </span>
-                </div>
-                <p class="paragrafo">Conte sobre o serviço que será realizado. Nossa equipe orienta a escolha e informa as opções disponíveis.</p>
-            </article>
-        </section>
-       
-=======
                     <li><a href="contato.html" aria-current="page">Contato</a></li>
                     <li><button id="modo-escuro" type="button">Modo escuro</button></li>
                 </ul>
@@ -190,7 +135,6 @@
             </div>
         </section>
     </main>
->>>>>>> a1b48be (Tudo Pronto para envio)
     <footer>
         <div id="titulo">
             <h2>BIBIU</h2>
@@ -202,11 +146,7 @@
             <ul>
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="empresa.html">A empresa</a></li>
-<<<<<<< HEAD
-                <li><a href="equipamento.html">Equipamentos</a></li>
-=======
                 <li><a href="equipamentos.html">Equipamentos</a></li>
->>>>>>> a1b48be (Tudo Pronto para envio)
                 <li><a href="contato.html">Contato</a></li>
             </ul>
         </div>
@@ -227,21 +167,6 @@
             document.body.classList.toggle('menu-aberto');
         })
 
-<<<<<<< HEAD
-        const duvidas = document.querySelectorAll('.duvidas')       
-
-        duvidas.forEach(element => {
-            element.addEventListener('click', () => {
-                const span = element.querySelector('.duvidas-span')
-                span.textContent = span.textContent === " - " ? "x" : " - ";
-                span.classList.toggle('aberto');
-                const paragrafo = element.querySelector('.paragrafo');
-                paragrafo.classList.toggle('aberto');
-            })
-        });
-
-=======
->>>>>>> a1b48be (Tudo Pronto para envio)
         const tema_atual = localStorage.getItem('tema');
 
         if (tema_atual === 'escuro') {
@@ -258,10 +183,6 @@
 
             botao_escuro.textContent = botao_escuro.textContent === "Modo escuro" ? "Modo claro" : "Modo escuro";
         })
-<<<<<<< HEAD
-    </script>
-</html>
-=======
 
         /* --- formulário de contato --- */
         const form = document.querySelector('#form-orcamento')
@@ -284,4 +205,3 @@
         })
     </script>
 </html>
->>>>>>> a1b48be (Tudo Pronto para envio)
