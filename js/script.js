@@ -35,3 +35,23 @@ duvidas.forEach(element => {
         paragrafo.classList.toggle('aberto');
     })
 });
+
+/* --- formulário de contato --- */
+const form = document.querySelector('#form-orcamento')
+const status = document.querySelector('#status-form')
+const whatsapp = document.querySelector('#whatsapp')
+
+// máscara simples: (84) 90000-0000
+whatsapp.addEventListener('input', () => {
+    let n = whatsapp.value.replace(/\D/g, '').slice(0, 11)
+    if (n.length > 6) n = `(${n.slice(0,2)}) ${n.slice(2,7)}-${n.slice(7)}`
+    else if (n.length > 2) n = `(${n.slice(0,2)}) ${n.slice(2)}`
+    whatsapp.value = n
+})
+
+form.addEventListener('submit', (evento) => {
+    evento.preventDefault()
+    status.hidden = false
+    status.textContent = 'Solicitação enviada! Nossa equipe entrará em contato em breve.'
+    form.reset()
+})

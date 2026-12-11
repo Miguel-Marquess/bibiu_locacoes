@@ -155,53 +155,6 @@
             <p>Segunda a sexta, das 7 as 17hr</p>
         </div>
     </footer>
+    <script src="js/script.js"></script>
 </body>
-    <script>
-        const botao_hamburguer = document.querySelector('#btn-menu')
-        const menu_hamburguer = document.querySelector('#hamburguer')
-
-        botao_hamburguer.addEventListener('click', () => {
-            botao_hamburguer.textContent = botao_hamburguer.textContent === '☰' ? 'X' : '☰';
-            menu_hamburguer.classList.toggle('fechado');
-            menu_hamburguer.classList.toggle('aberto');
-            document.body.classList.toggle('menu-aberto');
-        })
-
-        const tema_atual = localStorage.getItem('tema');
-
-        if (tema_atual === 'escuro') {
-            document.body.classList.add('escuro');
-            document.querySelector('#modo-escuro').textContent = 'Modo claro';
-        }
-
-        const botao_escuro = document.querySelector('#modo-escuro');
-        botao_escuro.addEventListener('click', () => {
-            document.body.classList.toggle('escuro');
-            const tema = document.body.classList.contains('escuro') ? 'escuro' : 'claro';
-
-            localStorage.setItem('tema', tema);
-
-            botao_escuro.textContent = botao_escuro.textContent === "Modo escuro" ? "Modo claro" : "Modo escuro";
-        })
-
-        /* --- formulário de contato --- */
-        const form = document.querySelector('#form-orcamento')
-        const status = document.querySelector('#status-form')
-        const whatsapp = document.querySelector('#whatsapp')
-
-        // máscara simples: (84) 90000-0000
-        whatsapp.addEventListener('input', () => {
-            let n = whatsapp.value.replace(/\D/g, '').slice(0, 11)
-            if (n.length > 6) n = `(${n.slice(0,2)}) ${n.slice(2,7)}-${n.slice(7)}`
-            else if (n.length > 2) n = `(${n.slice(0,2)}) ${n.slice(2)}`
-            whatsapp.value = n
-        })
-
-        form.addEventListener('submit', (evento) => {
-            evento.preventDefault()
-            status.hidden = false
-            status.textContent = 'Solicitação enviada! Nossa equipe entrará em contato em breve.'
-            form.reset()
-        })
-    </script>
 </html>
