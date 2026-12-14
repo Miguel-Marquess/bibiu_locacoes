@@ -29,7 +29,7 @@ const duvidas = document.querySelectorAll('.duvidas')
 duvidas.forEach(element => {
     element.addEventListener('click', () => {
         const span = element.querySelector('.duvidas-span')
-        span.textContent = span.textContent === " - " ? "x" : " - ";
+        span.textContent = span.textContent === " - " ? " + " : " - ";
         span.classList.toggle('aberto');
         const paragrafo = element.querySelector('.paragrafo');
         paragrafo.classList.toggle('aberto');
