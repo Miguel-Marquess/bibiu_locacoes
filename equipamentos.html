@@ -40,11 +40,11 @@
         <aside id="busca-equipamentos">
             <h3>Encontre seu equipamento</h3>
             <input type="search" placeholder="Buscar equipamento...">
-            <button type="button" id="todos-equipamentos">Todos os equipamentos</button>
-            <button type="button" class="itens" id="item-andaimes">Andaimes</button>
-            <button type="button" class="itens" id="item-escoras">Escoras</button>
-            <button type="button" class="itens" id="item-betoneiras">Betoneiras</button>
-            <button type="button" class="itens" id="item-marteletes">Marteletes</button>
+            <button type="button" class="botao-escolhido itens">Todos</button>
+            <button type="button" class="itens" id="andaimes">Andaimes</button>
+            <button type="button" class="itens" id="escoras">Escoras</button>
+            <button type="button" class="itens" id="betoneiras">Betoneiras</button>
+            <button type="button" class="itens" id="marteletes">Marteletes</button>
             <div id="ajuda">
                 <h4>Precisa de ajuda?</h4>
                 <p>Descreva sua obra e nós ajudamos você</p>
@@ -54,7 +54,7 @@
         
         <section class="produtos" id="produtos-equipamentos">
             <p>4 categorias de equipamentos</p>
-            <article>
+            <article  data-trilha="andaimes">
                 <img src="media/Andaimes.svg" alt="">
                 <div>
                     <h4>Andaimes</h4>
@@ -62,7 +62,7 @@
                     <a href="andaime.html" class="link">Ver equipamento →</a>
                 </div>
             </article>
-            <article>
+            <article  data-trilha="escoras">
                 <img src="media/Escoras.svg" alt="">
                 <div>
                     <h4>Escoras</h4>
@@ -70,17 +70,17 @@
                     <a href="escoras.html" class="link">Ver equipamento →</a>
                 </div>
             </article>
-            <article>
+            <article data-trilha="betoneiras">
                 <img src="media/Betoneiras.svg" alt="">
-                <div>
+                <div >
                     <h4>Betoneiras</h4>
                     <p>Faça cimento</p>
                     <a href="betoneiras.html" class="link">Ver equipamento →</a>
                 </div>
             </article>
-            <article>
+            <article data-trilha="marteletes">
                 <img src="media/Marteletes.svg" alt="">
-                <div>
+                <div  >
                     <h4>Marteletes</h4>
                     <p>Potência para perfurar</p>
                     <a href="marteletes.html" class="link">Ver equipamento →</a>

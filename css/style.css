@@ -98,7 +98,7 @@ body.escuro #titulo h2 {
     background: none;
     border: none;
     color: var(--color-surface);
-    transition: 0.5;
+    transition: 0.5s;
 }
 
 #btn-menu:hover {
@@ -365,6 +365,7 @@ body.escuro #outdor p {
     flex-direction: column;
     gap: 0.7rem;
     padding: 1rem;
+    transition: all 0.4s;
 }
 
 #catalogo {
@@ -488,28 +489,34 @@ footer div#navegue ul li a:hover{
     color: var(--color-primary);
 }
 
-#busca-equipamentos button.itens, #todos-equipamentos, input{
+#busca-equipamentos button.itens, input{
     border: 1px solid transparent;
     padding: var(--botao-padding);
     text-align: left;
     background: none;
-    transition: 0.5s;
+    transition: all 0.5s;
     border-radius: var(--radius);
+    cursor: pointer;
 }
 
-#busca-equipamentos input{
+#busca-equipamentos input {
     border: 1px solid var(--muted);
     outline: none;
-}
-
-#todos-equipamentos {
-    background: var(--color-primary);
-    color: var(--color-background);
 }
 
 #busca-equipamentos button.itens {
     color: var(--muted);
 }
+
+#busca-equipamentos button.botao-escolhido {
+    background: var(--color-primary);
+    color: var(--color-surface);
+}
+
+#busca-equipamentos button.botao-escolhido {
+    background: var(--color-primary);
+}
+
 #busca-equipamentos button.itens:hover {
     border: 1px solid var(--muted);
 }
@@ -646,4 +653,14 @@ p {
 }
 
 
+#produtos-equipamentos .escolhido {
+    transform: translateY(-5px);
+    padding: 0.6rem;
+    border: 1px solid var(--color-primary);
+    border-radius: var(--radius);
+}
 
+#produtos-equipamentos .tirar-foco {
+    opacity: 40%;
+    transform: translateY(+5px);
+}

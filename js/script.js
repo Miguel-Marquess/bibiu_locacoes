@@ -42,16 +42,50 @@ const status = document.querySelector('#status-form')
 const whatsapp = document.querySelector('#whatsapp')
 
 // máscara simples: (84) 90000-0000
-whatsapp.addEventListener('input', () => {
+
+if (whatsapp) {
+    whatsapp.addEventListener('input', () => {
     let n = whatsapp.value.replace(/\D/g, '').slice(0, 11)
     if (n.length > 6) n = `(${n.slice(0,2)}) ${n.slice(2,7)}-${n.slice(7)}`
     else if (n.length > 2) n = `(${n.slice(0,2)}) ${n.slice(2)}`
     whatsapp.value = n
-})
+    })
+}
 
-form.addEventListener('submit', (evento) => {
+else if (form) {
+    form.addEventListener('submit', (evento) => {
     evento.preventDefault()
     status.hidden = false
     status.textContent = 'Solicitação enviada! Nossa equipe entrará em contato em breve.'
     form.reset()
+})
+}
+
+// adiciona hover no equipamento escolhido na aba de equipamentos
+
+const equipamentos = document.querySelectorAll('#produtos-equipamentos article');
+const botaoEscolhido = document.querySelectorAll('#busca-equipamentos .itens');
+
+botaoEscolhido.forEach((botao) => {
+    botao.addEventListener('click', () => {
+        const escolhido = botao.textContent.toLowerCase();
+        
+        botaoEscolhido.forEach((outrobotao) => {
+            outrobotao.classList.remove('botao-escolhido');
+        })
+
+        botao.classList.add('botao-escolhido');
+        
+        equipamentos.forEach((equipamento) => {
+            const todos = escolhido === 'todos';
+            const selecionado = equipamento.dataset.trilha === escolhido;
+
+            console.log(equipamento)
+
+            equipamento.classList.toggle('tirar-foco', !todos && !selecionado);
+            equipamento.classList.toggle('escolhido', !todos && selecionado);
+        console.log(botao)
+
+        })
+    })
 })
