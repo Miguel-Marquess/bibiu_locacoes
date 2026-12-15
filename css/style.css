@@ -464,6 +464,10 @@ footer div#navegue ul li a:hover{
     padding: var(--botao-padding);
 }
 
+footer p {
+    color: var(--muted);
+}
+
 
 @media (min-width: 600px) {
     footer {
