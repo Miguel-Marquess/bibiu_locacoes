@@ -21,7 +21,7 @@ body.escuro {
     --muted: #A0AFBD;
 }
 p, small {
-    color: var(--b-azul);
+    color: var(--muted);
 }
 
 .migalhas {
@@ -51,7 +51,7 @@ p, small {
 }
 #entrada-andaime figcaption { font-size: .75rem; opacity: .7; margin-top: 8px; }
 #entrada-andaime > div { grid-area: texto; }
-#entrada-andaime h4 { font-size: .72rem; letter-spacing: .08em; color: var(--b-azul); margin-bottom: 8px; }
+#entrada-andaime h4 { font-size: 1rem; letter-spacing: .08em; color: var(--b-azul); margin-bottom: 8px; }
 #entrada-andaime h1 { color: var(--b-azul); font-size: clamp(1.8rem, 5vw, 2.4rem); margin-bottom: 12px; }
 #entrada-andaime p { line-height: 1.6; margin-bottom: 10px;color: var(--color-primary); }
 
@@ -76,7 +76,7 @@ p, small {
 /* informações */
 #andaime-page .secao { padding: 40px 20px; }
 #andaime-page .secao.surface { background: var(--b-superficie); }
-#andaime-page .secao h4 { font-size: .72rem; letter-spacing: .08em; color: var(--b-azul); margin-bottom: 8px; }
+#andaime-page .secao h4 { letter-spacing: .08em; color: var(--b-azul); margin-bottom: 8px; }
 #andaime-page .secao h2 { color: var(--b-azul); font-size: clamp(1.4rem, 4vw, 2rem); margin-bottom: 12px; }
 
 .detalhes {
@@ -114,8 +114,15 @@ td {
 .antes-de-alugar .aviso { font-size: .8rem; color: var(--b-azul); font-weight: 500; }
 
 /* outros equipamentos (reaproveita .produtos do style.css; só ajusta o detalhe) */
-#outros-equipamentos small { display: block; opacity: .65; font-size: .75rem; margin: 4px 0 8px; }
+#outros-equipamentos small { display: block; font-size: 1rem; margin: 4px 0 8px; color: blue;}
 #outros-equipamentos article img { width: 100%; object-fit: cover; }
+#outros-equipamentos p {
+    color: var(--color-primary);
+}
+
+#outros-equipamentos article div h4 {
+    font-size: 1.5rem;
+}
 
 .chamada {
     background: var(--b-azul, #134b8a); color: #fff; padding: 32px 20px;
